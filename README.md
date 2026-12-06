@@ -1,5 +1,25 @@
 # NeoMundi AI Weather
 
+> ## 🔴 Closure notice — 2026-12-06
+>
+> This repository's canonical release (2026-10-30) is no longer the
+> active publication channel. The real, currently running AI Weather
+> pipeline lives on **NeoMundi Station**
+> (`/etc/cron.d/meteo-publication-v1`, twice daily, 09:30 and 12:30 UTC)
+> and publishes to
+> **[station.neomundi.org/data/meteo.js](https://station.neomundi.org/data/meteo.js)**
+> and **[station.neomundi.org/meteo/](https://station.neomundi.org/meteo/)**.
+>
+> This was not a pipeline failure: the underlying measurement and
+> publication chain runs without interruption. It is this embed kit —
+> the widgets, the standalone pages, the distribution surface in this
+> repository — that was never re-pointed to the new source after the
+> migration, and nobody announced the change publicly until now.
+>
+> This repository is archived as-is. Its contents (widgets, audits,
+> design docs) remain readable for history, but should not be treated as
+> describing where AI Weather data is published today.
+
 **Measure once. Publish everywhere.**
 
 An open-source embed kit for runtime AI behavioral observation. One daily
