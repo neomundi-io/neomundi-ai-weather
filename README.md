@@ -1,5 +1,18 @@
 # NeoMundi AI Weather
 
+**[Observations actuelles sur Station](https://station.neomundi.org/meteo/)** · [English closure notice](#closure-notice)
+
+## À propos de cette archive
+
+Pour consulter les observations en cours, ouvrez le [baromètre métier de Station](https://station.neomundi.org/meteo/). Les [données de la Météo des IA](https://station.neomundi.org/data/meteo.js) sont également publiées sur Station.
+
+Ce dépôt conserve les widgets et les pages de la version du 30 octobre 2026. Ils utilisent encore l’ancienne source. Une couleur affichée par un widget ne renseigne donc pas sur le comportement actuel d’un modèle.
+
+- [Comprendre les catégories de questions](QUESTION_CATEGORIES_METHODOLOGY_FR.md)
+- [Consulter la documentation historique des widgets](intégration_FR.md) pour reproduire une ancienne intégration. Les adresses de ce guide correspondent à la version d’origine.
+
+<a id="closure-notice"></a>
+
 > ## 🔴 Closure notice — 2026-12-06
 >
 > This repository's canonical release (2026-10-30) is no longer the
@@ -16,9 +29,8 @@
 > repository — that was never re-pointed to the new source after the
 > migration, and nobody announced the change publicly until now.
 >
-> This repository is archived as-is. Its contents (widgets, audits,
-> design docs) remain readable for history, but should not be treated as
-> describing where AI Weather data is published today.
+> The widgets, audits and design documents below describe the historical
+> release. Use the Station links above for current observations.
 
 **Measure once. Publish everywhere.**
 
